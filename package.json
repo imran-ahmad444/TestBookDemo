@@ -1,7 +1,16 @@
+
+
 {
+  
+ 
+
   "name": "testbookseries",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://imran-ahmad444.github.io/TestBookDemo",
+
+ 
+
   "dependencies": {
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^6.9.1",
@@ -9,6 +18,8 @@
     "@testing-library/user-event": "^13.5.0",
     "ajv": "^6.12.6",
     "ajv-keywords": "^3.5.2",
+    "gh-pages": "^6.3.0",
+
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-router-dom": "^7.9.3",
@@ -19,7 +30,12 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+"deploy": "gh-pages -d build"
+
+
+
   },
   "eslintConfig": {
     "extends": [

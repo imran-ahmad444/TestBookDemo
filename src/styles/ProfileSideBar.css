@@ -1,0 +1,155 @@
+.profile-sidebar {
+  width: 260px;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-left: 1px solid #d9e3f0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  height: 100%;
+}
+
+/* Username */
+.user-name {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Status Section - small attractive boxes */
+.status-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  min-width: 60px;
+}
+
+/* Status Colors */
+.answered { background-color: #28a745; }
+.not-answered { background-color: #dc3545; }
+.marked { background-color: #ffc107; color: black; }
+.mark-answered { background-color: #17a2b8; }
+.not-visited { background-color: #6c757d; }
+
+/* Symbol */
+.symbol { font-size: 12px; }
+
+/* Dummy Sections */
+.other-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dummy-section {
+  background-color: #e3e3e3;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.dummy-section:hover {
+  background-color: #d1d1d1;
+}
+
+/* Question Navigator */
+.question-navigator {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.question-box {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e3f2ff;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.question-box:hover {
+  background-color: #0078ff;
+  color: white;
+}
+
+/* Question Status Colors */
+.question-box.answered { background-color: #28a745; color: white; }
+.question-box.not-answered { background-color: #dc3545; color: white; }
+.question-box.marked { background-color: #ffc107; color: black; }
+.question-box.mark-answered { background-color: #17a2b8; color: white; }
+.question-box.not-visited { background-color: #6c757d; color: white; }
+
+/* Bottom Buttons */
+.bottom-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: auto;
+}
+
+/* Group for Question Paper + Instruction */
+.option-group {
+  display: flex;
+  gap: 6px;
+}
+
+/* Individual buttons inside the group */
+.option-box {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background-color: #dbe7ff;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 13px;
+}
+
+.option-box:hover {
+  background-color: #a3c0ff;
+}
+
+/* Submit Test button below the group */
+.submit-test {
+  padding: 8px 10px;
+  border-radius: 6px;
+  background-color: #0078ff;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  margin-top: 4px;
+  font-size: 13px;
+}
+
+.submit-test:hover {
+  background-color: #0056b3;
+}
+

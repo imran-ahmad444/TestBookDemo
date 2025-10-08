@@ -1,0 +1,26 @@
+.section-bar {
+  display: flex;
+  gap: 20px;
+  padding: 12px 20px;
+  background-color: #f9f9f9; /* light grey background for page/section bar */
+  color: #000; /* black text */
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.section-bar span {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.section-bar span:hover {
+  color: #0078ff; /* optional hover effect */
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .section-bar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}

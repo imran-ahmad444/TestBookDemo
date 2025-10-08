@@ -1,0 +1,45 @@
+/* .instruction-container {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.instruction-container h2 {
+  color: #0d6efd;
+  margin-bottom: 15px;
+}
+
+.instruction-container ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.instruction-container li {
+  margin-bottom: 10px;
+  color: #333;
+} */
+
+.instructions-container {
+  line-height: 1.6;
+  color: #333;
+}
+
+.instructions-container h2 {
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.instructions-container ol {
+  padding-left: 20px;
+}
+
+.instructions-container ul {
+  list-style-type: none;
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.instructions-container li {
+  margin-bottom: 10px;
+}

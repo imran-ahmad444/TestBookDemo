@@ -1,0 +1,191 @@
+/* Page wrapper */
+.instructions-page-wrapper {
+  width: 100%;
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+/* Header spans full width */
+.header {
+  width: 100%;
+  background-color: #fff;
+  padding: 15px 20px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #ccc;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #333;
+  text-align: left;
+}
+
+/* Instructions + Profile wrapper */
+.instructions-content-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+/* Instructions content left */
+.instructions-content {
+  flex: 1;
+  margin-right: 220px; /* leave space for profile */
+}
+
+/* Profile sidebar right */
+.profile-sidebar {
+  width: 200px;
+  position: absolute;
+  top: 100px; /* below header */
+  right: 20px;
+}
+
+/* General Instructions */
+.general-instruction {
+  margin-bottom: 15px;
+  padding: 15px;
+  background-color: #fafafa;
+}
+
+.general-instruction h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align: center;
+  color: #333;
+}
+
+.general-instruction p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Duration & Max Marks */
+.duration-maxmarks {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Instructions list */
+.instructions-list {
+  margin-bottom: 20px;
+}
+
+.instructions-list ol {
+  padding-left: 20px;
+}
+
+.instructions-list li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  font-size: 15px;
+  color: #555;
+}
+
+/* Language Section */
+.language-section {
+  margin-bottom: 20px;
+}
+
+.language-section h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.language-note {
+  font-size: 14px;
+  color: red;
+  margin-bottom: 5px;
+}
+
+.language-section select {
+  padding: 6px 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Declaration */
+.declaration {
+  font-size: 14px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  color: #444;
+}
+
+.declaration input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+/* Buttons row */
+.buttons-row {
+  display: flex;
+  justify-content: flex-start; /* previous left, begin centered handled with margin */
+  align-items: center;
+  gap: 10px;
+}
+
+.previous-btn {
+  background-color: #f1f1f1;
+  border: 1px solid #ccc;
+  color: #333;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.previous-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.begin-btn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: auto; /* pushes it to center between content area */
+  margin-right: auto;
+}
+
+.begin-btn:hover:enabled {
+  background-color: #45a049;
+}
+
+.begin-btn:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .profile-sidebar {
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+  }
+  .instructions-content {
+    margin-right: 0;
+  }
+  .buttons-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .begin-btn {
+    margin-left: 0;
+  }
+}

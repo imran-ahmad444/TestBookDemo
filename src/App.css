@@ -1,38 +1,49 @@
-.App {
-  text-align: center;
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f6fa;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.app-container {
+  height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: center;
+}
+
+.main-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* The left side (Instructions) */
+.instructions-wrapper {
+  flex: 1;
+  margin-right: 25%;
+  background-color: #fff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Smooth scrolling area */
+.instructions-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 25px 40px;
+  scroll-behavior: smooth;
+}
+
+/* Right fixed Profile section */
+.profile-section {
+  position: fixed;
+  right: 0;
+  top: 60px; /* matches header height */
+  width: 25%;
+  height: calc(100% - 60px);
+  background-color: #f5f9ff;
+  border-left: 1px solid #ddd;
+  display: flex;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  align-items: center;
 }

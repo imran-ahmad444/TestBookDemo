@@ -1,0 +1,30 @@
+.test-options {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.option-box {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: #f0f4ff;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.option-box:hover {
+  background-color: #0078ff;
+  color: white;
+}
+
+.submit-test {
+  background-color: #dc3545;
+  color: white;
+}
+
+.submit-test:hover {
+  background-color: #c82333;
+}

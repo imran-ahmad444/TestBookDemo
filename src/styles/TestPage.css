@@ -1,0 +1,83 @@
+/* Page layout */
+.test-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Main content + sidebar */
+.test-main-content {
+  display: flex;
+  flex: 1;
+  gap: 10px;
+  padding: 10px;
+  overflow: hidden;
+}
+
+/* Left content area (questions + footer) */
+.main-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #f5f5f5;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+/* Question area grows to fill space above footer */
+.question-area {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 10px;
+}
+
+/* Footer */
+.test-footer {
+  display: flex;
+  gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid #dcdcdc;
+  flex-shrink: 0; /* keeps footer height fixed */
+}
+
+/* Footer buttons common style */
+.footer-btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+/* Individual footer buttons */
+.mark-next {
+  background-color: #dbe7ff;
+  color: #0078ff;
+}
+.mark-next:hover { background-color: #a3c0ff; }
+
+.clear-response {
+  background-color: #f8d7da;
+  color: #dc3545;
+}
+.clear-response:hover { background-color: #f5b0b0; }
+
+.submit-section {
+  background-color: #0078ff;
+  color: white;
+}
+.submit-section:hover { background-color: #0056b3; }
+
+.save-next {
+  background-color: #dbe7ff;
+  color: #0078ff;
+}
+.save-next:hover { background-color: #a3c0ff; }
+
+/* Sidebar */
+.profile-sidebar {
+  flex: 0 0 260px;
+  height: auto;
+}

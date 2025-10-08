@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/testbookseries/static/css/main.5d5a3e7e.css",
-    "main.js": "/testbookseries/static/js/main.17541933.js",
-    "index.html": "/testbookseries/index.html",
-    "main.5d5a3e7e.css.map": "/testbookseries/static/css/main.5d5a3e7e.css.map",
-    "main.17541933.js.map": "/testbookseries/static/js/main.17541933.js.map"
+    "main.css": "/TestBookDemo/static/css/main.5d5a3e7e.css",
+    "main.js": "/TestBookDemo/static/js/main.17541933.js",
+    "index.html": "/TestBookDemo/index.html",
+    "main.5d5a3e7e.css.map": "/TestBookDemo/static/css/main.5d5a3e7e.css.map",
+    "main.17541933.js.map": "/TestBookDemo/static/js/main.17541933.js.map"
   },
   "entrypoints": [
     "static/css/main.5d5a3e7e.css",

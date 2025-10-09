@@ -16,15 +16,3 @@ const Profile = () => {
 
 export default Profile;
 
-// const Profile = () => {
-//   return (
-//     <div className="profile-card">
-//       <h3>My Profile</h3>
-//       <p><strong>Name:</strong> Imran Ahmad</p>
-//       <p><strong>Exam:</strong> UPSC</p>
-//       <p><strong>Attempt:</strong> 1st</p>
-//     </div>
-//   );
-// };
-
-// export default Profile;

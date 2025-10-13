@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/TestBookDemo/static/css/main.810bea03.css",
-    "main.js": "/TestBookDemo/static/js/main.2b54c8d6.js",
+    "main.css": "/TestBookDemo/static/css/main.67c3b905.css",
+    "main.js": "/TestBookDemo/static/js/main.90c50566.js",
     "index.html": "/TestBookDemo/index.html",
-    "main.810bea03.css.map": "/TestBookDemo/static/css/main.810bea03.css.map",
-    "main.2b54c8d6.js.map": "/TestBookDemo/static/js/main.2b54c8d6.js.map"
+    "main.67c3b905.css.map": "/TestBookDemo/static/css/main.67c3b905.css.map",
+    "main.90c50566.js.map": "/TestBookDemo/static/js/main.90c50566.js.map"
   },
   "entrypoints": [
-    "static/css/main.810bea03.css",
-    "static/js/main.2b54c8d6.js"
+    "static/css/main.67c3b905.css",
+    "static/js/main.90c50566.js"
   ]
 }
